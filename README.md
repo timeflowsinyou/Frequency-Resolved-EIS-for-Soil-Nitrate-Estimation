@@ -18,19 +18,15 @@ The value 0.8983 rounds to 0.90 when reported to two decimal places. This roundi
 
 ## 1. Frequency-Resolved Impedance Information
 
-Each observation contains impedance magnitude and phase measured at 201 original frequencies spanning 20 Hz to 1 MHz. The complete spectrum contains information in several forms:
+Each observation contains impedance magnitude and phase measured at 201 frequencies from 20 Hz to 1 MHz. For the illustrated specimen, M10_01, impedance magnitude decreases across the six concentration stages while conductance increases. Phase separates by stage near the low-frequency end, converges at intermediate frequencies, and diverges again toward 1 MHz. Susceptance also separates by stage at low frequencies and rises sharply toward the high-frequency end.
 
-- broadband impedance level;
-- concentration-dependent spectral shape;
-- frequency-dependent phase response;
-- low-, intermediate-, and high-frequency transitions;
-- interactions with corrected soil density and water content.
+Complex impedance and admittance are mathematically equivalent through the invertible relation $Y=1/Z=G+jB$. Magnitude and phase show the impedance level and phase response directly. Conductance and susceptance express the same measurements as real and imaginary admittance components, giving different visual emphasis to stage separation and frequency-dependent shape.
 
 Controlled frequency-reduction experiments showed that information loss was representation-dependent. Retaining only a contiguous low-frequency subset removed high-frequency phase and shape information that was important for the spectral level/shape model. The frozen prediction workflow therefore preserves all 201 measured frequencies and does not apply smoothing or spectral interpolation.
 
-![Frequency-resolved impedance information and input-range effects](figures/figure_1_frequency_information.png)
+![Measured impedance and derived admittance spectra with the frequency-range comparison](figures/figure_1_frequency_information.png)
 
-**Figure 1. Frequency-resolved impedance information.** Full-spectrum magnitude and phase responses illustrate how concentration-dependent information is distributed across the measured frequency range. The controlled input-range comparison shows that complete-range sampling is especially important for the spectral level/shape representation.
+**Figure 1. Frequency-resolved impedance and admittance.** Panels A–D show impedance magnitude, phase, conductance, and susceptance for the same six concentration stages of M10_01. Conductance and susceptance were calculated from the reciprocal of each measured complex impedance spectrum before averaging. Lines show stage means and shading shows ± one sample standard deviation across technical repeats. Insets show the same phase and susceptance data over 20–1,000 Hz on expanded vertical scales. Panel E shows the controlled frequency-range comparison.
 
 ## 2. Feature Representation and Model Selection
 
